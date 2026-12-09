@@ -1,4 +1,4 @@
-# Surya Pratap Shandilya: Portfolio
+# Surya Pratap Shanidilya: Portfolio
 
 🌐 **Live:** https://suryadev2026.github.io
 
