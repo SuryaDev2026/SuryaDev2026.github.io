@@ -110,7 +110,7 @@ function renderTimeline() {
 }
 
 function typeRoles() {
-  const roles = ["AI Engineer", "Java Full Stack Developer", "Problem Solver", "Lifelong Learner"];
+  const roles = ["an AI Engineer", "a Java Full Stack Developer", "a Problem Solver", "a Lifelong Learner"];
   const el = document.getElementById("typed");
   let r = 0, c = 0, deleting = false;
   (function tick() {
